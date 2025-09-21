@@ -1,0 +1,303 @@
+{
+  "governorates": [
+    {
+      "name": "أمانة العاصمة",
+      "districts": [
+        {
+          "name": "التحرير",
+          "subdistricts": [
+            "القاع",
+            "بير العزب",
+            "شعوب (جزء)"
+          ]
+        },
+        {
+          "name": "معين",
+          "subdistricts": [
+            "حي الوحدة",
+            "حدة",
+            "حدة الجنوبية"
+          ]
+        },
+        {
+          "name": "شعوب",
+          "subdistricts": [
+            "المسيرة",
+            "الصافية",
+            "شعوب القديمة"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "صنعاء",
+      "districts": [
+        {
+          "name": "سنحان وبني بهلول",
+          "subdistricts": [
+            "بيت بوس",
+            "الرباط",
+            "بني بهلول"
+          ]
+        },
+        {
+          "name": "بني حشيش",
+          "subdistricts": [
+            "بيت دغيش",
+            "بيت عذران",
+            "وادي الاجبار"
+          ]
+        },
+        {
+          "name": "بني مطر",
+          "subdistricts": [
+            "ظفير همدان",
+            "حبابه",
+            "بيت حاضر"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "عدن",
+      "districts": [
+        {
+          "name": "المنصورة",
+          "subdistricts": [
+            "الممدارة",
+            "المنصورة القديمة"
+          ]
+        },
+        {
+          "name": "خور مكسر",
+          "subdistricts": [
+            "العريش",
+            "المعلا (جزء)"
+          ]
+        },
+        {
+          "name": "كريتر",
+          "subdistricts": [
+            "القاهرة",
+            "العيدروس"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "تعز",
+      "districts": [
+        {
+          "name": "المظفر",
+          "subdistricts": [
+            "وادي القاضي",
+            "باب موسى"
+          ]
+        },
+        {
+          "name": "القاهرة",
+          "subdistricts": [
+            "كلابه",
+            "ثعبات"
+          ]
+        },
+        {
+          "name": "صالة",
+          "subdistricts": [
+            "صالة القديمة",
+            "ثعبات (جزء)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "إب",
+      "districts": [
+        {
+          "name": "إب",
+          "subdistricts": [
+            "السوق",
+            "الملعب"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "الحديدة",
+      "districts": [
+        {
+          "name": "الحوك",
+          "subdistricts": [
+            "الصحي"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "حضرموت",
+      "districts": [
+        {
+          "name": "المكلا",
+          "subdistricts": [
+            "الديس",
+            "فوه"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ذمار",
+      "districts": [
+        {
+          "name": "ذمار",
+          "subdistricts": [
+            "بني شصعه"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "عمران",
+      "districts": [
+        {
+          "name": "عمران",
+          "subdistricts": [
+            "حبور ظليمة"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "حجة",
+      "districts": [
+        {
+          "name": "حجة",
+          "subdistricts": [
+            "عبس (جزء)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "صعدة",
+      "districts": [
+        {
+          "name": "صعدة",
+          "subdistricts": [
+            "قحزة"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "مأرب",
+      "districts": [
+        {
+          "name": "مدينة مأرب",
+          "subdistricts": [
+            "الروضة"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "الجوف",
+      "districts": [
+        {
+          "name": "الحزم",
+          "subdistricts": [
+            "الغيل"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ريمة",
+      "districts": [
+        {
+          "name": "الجبين",
+          "subdistricts": [
+            "مصاف"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "المحويت",
+      "districts": [
+        {
+          "name": "المحويت",
+          "subdistricts": [
+            "الملحان (جزء)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "البيضاء",
+      "districts": [
+        {
+          "name": "البيضاء",
+          "subdistricts": [
+            "رداع (جزء)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "لحج",
+      "districts": [
+        {
+          "name": "الحوطة",
+          "subdistricts": [
+            "صبر"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "أبين",
+      "districts": [
+        {
+          "name": "زنجبار",
+          "subdistricts": [
+            "الكود"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "شبوة",
+      "districts": [
+        {
+          "name": "عتق",
+          "subdistricts": [
+            "العوشان"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "المهرة",
+      "districts": [
+        {
+          "name": "الغيضة",
+          "subdistricts": [
+            "الفيدمي"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "سقطرى",
+      "districts": [
+        {
+          "name": "حديبو",
+          "subdistricts": [
+            "ديكسام"
+          ]
+        }
+      ]
+    }
+  ]
+}
